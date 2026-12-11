@@ -1,0 +1,89 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hirsch, Joy": {
+      "orcid": "0000-0002-1418-6489",
+      "affiliations": [
+        {
+          "name": "Yale School of Medicine",
+          "identifier": "https://ror.org/03pnmqc26",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.dz08kps16",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1098/rstb.2021.0472",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001522",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001522",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "R01MH107513"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "R01MH119430"
+    }
+  ],
+  "title": "Spontaneous mimicry of live facial expressions: A biological mechanism for emotional contagion",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "2.16 GB (132 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 22 hyperscanning dyads who viewed and spontaneously mimicked live facial expressions. It supports investigation of the neural mechanisms linking facial mimicry and emotional contagion, as proposed by the embodied emotion model. The data are oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF) from the original Dryad release.",
+  "methods_description": "Recordings used a Shimadzu LABNIRS 80-fibre continuous-wave fNIRS system with three wavelengths (780, 805, 830 nm), sampled at about 30 Hz. Optical density changes were converted to relative HbO and HbR concentrations using the Beer-Lambert equation. Two participants were recorded simultaneously in each dyad during a facial mimicry task.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "facial mimicry"
+    },
+    {
+      "term": "emotional contagion"
+    },
+    {
+      "term": "social neuroscience"
+    },
+    {
+      "term": "hemoglobin concentration"
+    }
+  ],
+  "source_hash": "49f4e31a67ec954ee2adfd550e701b55dd7714daeb4d8e39fe40d6a018f807e3"
+}
