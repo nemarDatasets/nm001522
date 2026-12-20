@@ -9,25 +9,20 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.5061/dryad.dz08kps16",
     "https://datadryad.org/dataset/doi:10.5061/dryad.dz08kps16",
+    "https://datadryad.org/api/v2/versions/205117",
     "https://doi.org/10.1098/rstb.2021.0472"
   ],
   "GeneratedBy": [
     {
-      "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The repository record (doi:10.5061/dryad.dz08kps16) says: \"Raw optical density variations were acquired at three wavelengths of light (780 nm, 805 nm, and 830 nm), which were translated into relative chromophore concentrations using a Beer-Lambert equation (Hazeki and Tamura 1988, Matcher, Elwell et al.\" Source format as read by the converter: signal tables."
-    },
-    {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "3c87f35def",
-      "CodeURL": "https://github.com/nemarDatasets/nm000869/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Name": "Conversion of the Dryad release to BIDS-NIRS",
+      "Description": "The Dryad release (version 3, 8 November 2022 public snapshot) holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities. The conversion writes the released values unchanged to SNIRF 1.1 and BIDS-NIRS. No filtering, resampling, cropping or rescaling was applied. Source format: per-run signal tables, two participants per file. The repository record (doi:10.5061/dryad.dz08kps16) says: \"Raw optical density variations were acquired at three wavelengths of light (780 nm, 805 nm, and 830 nm), which were translated into relative chromophore concentrations using a Beer-Lambert equation.\""
     }
   ],
   "SourceDatasets": [
     {
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.dz08kps16",
       "DOI": "10.5061/dryad.dz08kps16",
-      "Version": "1"
+      "Version": "3"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1098/rstb.2021.0472).",
@@ -38,5 +33,5 @@
     "National Institute of Mental Health, R01MH107513",
     "National Institute of Mental Health, R01MH119430"
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
