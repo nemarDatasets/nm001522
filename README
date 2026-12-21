@@ -6,9 +6,9 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 ## Dataset type: derivative
 - dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
 - The repository record (doi:10.5061/dryad.dz08kps16) says: "Raw optical density variations were acquired at three wavelengths of light (780 nm, 805 nm, and 830 nm), which were translated into relative chromophore concentrations using a Beer-Lambert equation (Hazeki and Tamura 1988, Matcher, Elwell et al." Source format as read by the converter: signal tables.
-## Original description (repository metadata, shortened)
+## Overview
 
-Observation of live facial expressions typically elicits similar expressions (facial mimicry) accompanied by shared emotional experiences (emotional contagion). The model of embodied emotion proposes that emotional contagion and facial mimicry are functionally linked although the neural [...]
+Observation of live facial expressions typically elicits similar expressions (facial mimicry) accompanied by shared emotional experiences (emotional contagion); the source release examines how emotional contagion and facial mimicry are functionally linked during live dyadic interaction.
 
 
 ## Citation and contact
@@ -24,7 +24,7 @@ Hirsch, Joy. "Spontaneous mimicry of live facial expressions: A biological mecha
 - Creators (repository metadata): Hirsch, Joy
 - Publication year: 2022
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
-- Associated paper: doi:10.1098/rstb.2021.0472 (Neural mechanisms for emotional contagion and spontaneous mimicry of live facial expressions) [paper link (confirmed, repo;reverse;title)]
+- Associated paper: doi:10.1098/rstb.2021.0472 (Neural mechanisms for emotional contagion and spontaneous mimicry of live facial expressions)
 
 
 ## Licence and ethics status (2026-12-01)
@@ -132,10 +132,10 @@ Acquisition facts that the recording files do not state, with where each value c
 ## Paper and verification
 
 - Paper: Joy Hirsch (first author) (2023). Neural mechanisms for emotional contagion and spontaneous mimicry of live facial expressions. Philosophical Transactions of the Royal Society B Biological Sciences. https://doi.org/10.1098/rstb.2021.0472
-- Association with this dataset: confirmed (data statement: Dryad dz08kps16 record reproduces the paper's methods (LABNIRS, 3 wavelengths, cap, nasion placement); its README describes two-participant file [...]; N: 20 dyads (40 participants) / deposit 22 sub-* labels, each one dyad file (README); 131 recordings; task: live face watching / movie watching (facial mimicry, emotional contagion) / deposit TaskName facialmimicry; device: Shimadzu LABNIRS, 780/805/830 nm, 30 Hz, 58 channels per participant / deposit 120 or 114 channels per dyad file (60 per participant), 30.3 Hz; authors: Hirsch J. et al. (Yale) / deposit Authors: Hirsch, Joy).
+- Association with this dataset: confirmed (data statement: Dryad dz08kps16 record reproduces the paper's methods (LABNIRS, 3 wavelengths, cap, nasion placement); its README describes two-participant files; N: 20 dyads (40 participants) / deposit 22 sub-* labels, each one dyad file (README); 131 recordings; task: live face watching / movie watching (facial mimicry, emotional contagion) / deposit TaskName facialmimicry; device: Shimadzu LABNIRS, 780/805/830 nm, 30 Hz, 58 channels per participant / deposit 120 or 114 channels per dyad file (60 per participant), 30.3 Hz; authors: Hirsch J. et al. (Yale) / deposit Authors: Hirsch, Joy).
 - Checked against this deposit (comparison of the deposit values with the paper, listed under Known issues and in the facts below).
 - Agrees (1): device.sampling_rate_hz (30).
-- Filled in from the paper (3): Manufacturer = Shimadzu in *_nirs.json (131 files) (doi:10.1098/rstb.2021.0472, page 4, paragraph 25); ManufacturersModelName = LABNIRS in *_nirs.json (131 files) (doi:10.1098/rstb.2021.0472, page 4, paragraph 25); EthicsApprovals = All participants provided written informed consent in accordance with guidelines approved by the Yale University Human I [...] in dataset_description.json (doi:10.1098/rstb.2021.0472, page 4, paragraph 20).
+- Filled in from the paper (3): Manufacturer = Shimadzu in *_nirs.json (131 files) (doi:10.1098/rstb.2021.0472, page 4, paragraph 25); ManufacturersModelName = LABNIRS in *_nirs.json (131 files) (doi:10.1098/rstb.2021.0472, page 4, paragraph 25); EthicsApprovals = All participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee (HIC no. 1501015178) in dataset_description.json (doi:10.1098/rstb.2021.0472, page 4, paragraph 20).
 - Stated by the paper, not in the BIDS metadata of this deposit (not written into data or participant files) (9): device.wavelengths_nm (780, 805, 830); placement.sd_distance_mm (30); placement.holder (extended head-coverage fNIRS cap, three sizes (60, 56.5, 54.5 cm)); placement.digitized (yes); placement.digitizer (structure.io 3D scanner (Occipital)); participants.age_mean (26.3); participants.age_sd (10.5); participants.age_unit (years); participants.population (adults).
 - Disagrees (4): placement.n_sources: deposit 120, 114, paper 40; placement.n_detectors: deposit 120, 114, paper 40; placement.n_channels: deposit 120, 114, paper 58; participants.n: deposit 22, paper 40. The data were kept; see Known issues.
 - Ethics (paper): "All participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee (HIC no. 1501015178)" (doi:10.1098/rstb.2021.0472, page 4, paragraph 20); consent: "All participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee".
