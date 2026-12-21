@@ -1,3 +1,6 @@
+1.0.2	2026-12-21
+  - Assigned consistent integer value codes matching trial_type (1088 and 2) across all *_events.tsv files and added official CC0-1.0 LICENSE.
+
 1.0.1	2026-12-20
   - Pin SourceDatasets to Dryad version 3 (8 November 2022 public snapshot, https://datadryad.org/api/v2/versions/205117). Remove references to code and QC files that are not part of this deposit. Add directory layout and explicit structural counts to README.
 1.0.0	2026-12-15
