@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spontaneous mimicry of live facial expressions: A biological mechanism for emotional contagion",
-  "description": "A BIDS-NIRS conversion of a public Dryad fNIRS release on spontaneous facial mimicry and emotional contagion during live dyadic interaction. It contains hemoglobin concentration changes (HbO, HbR, HbT) from 22 hyperscanning dyad folders, recorded with a Shimadzu LABNIRS system at about 30 Hz and stored in SNIRF format. The values are unchanged from the original release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system at three wavelengths (780, 805 and 830 nm). Optical density changes were converted to relative chromophore concentrations with the Beer-Lambert equation. Two participants were recorded simultaneously per file during a facial mimicry task. The Dryad signal tables were written to SNIRF 1.1 and BIDS-NIRS without filtering, resampling, cropping or rescaling.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public Dryad release of hyperscanning fNIRS recordings. Pairs of participants interacted live while oxygenated, deoxygenated and total haemoglobin concentration changes were recorded, to examine how facial mimicry and emotional contagion are functionally linked. It contains 131 recordings from 22 dyad folders, with values unchanged from the original release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system at about 30.3 Hz, using three wavelengths (780, 805 and 830 nm). Optical density changes were converted to relative HbO, HbR and HbT concentrations using the Beer-Lambert equation. The released tables were written unchanged to SNIRF 1.1 and BIDS-NIRS, with no filtering, resampling, cropping or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,7 +35,7 @@
       "term": "social interaction"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -86,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a88122e2f0a6a6ab7f5f66ee730f110233570849e3fb92665fe0bb2a0621c59c"
+  "source_hash": "0dcc32ffbd80d456a4efd6449be9cc5a7eb91cbe71779d30d652636a3e3560fc"
 }
