@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spontaneous mimicry of live facial expressions: A biological mechanism for emotional contagion",
-  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from a hyperscanning study of spontaneous facial mimicry and emotional contagion during live face-to-face interaction. It contains oxygenated, deoxygenated and total haemoglobin concentration changes from 22 dyad folders, recorded with a Shimadzu LABNIRS system at about 30 Hz. The data are a BIDS-NIRS (SNIRF) conversion of the Dryad release, with values left unchanged.",
-  "methods_description": "Continuous-wave fNIRS was acquired with a Shimadzu LABNIRS system at three wavelengths (780, 805 and 830 nm). Optical density changes were converted to relative HbO, HbR and HbT concentrations using the Beer-Lambert equation. Two participants were recorded simultaneously per file during a facial mimicry task. The conversion to SNIRF 1.1 applied no filtering, resampling or rescaling.",
+  "description": "A BIDS-NIRS conversion of a public Dryad fNIRS release on spontaneous facial mimicry and emotional contagion during live dyadic interaction. It contains hemoglobin concentration changes (HbO, HbR, HbT) from 22 hyperscanning dyad folders, recorded with a Shimadzu LABNIRS system at about 30 Hz and stored in SNIRF format. The values are unchanged from the original release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system at three wavelengths (780, 805 and 830 nm). Optical density changes were converted to relative chromophore concentrations with the Beer-Lambert equation. Two participants were recorded simultaneously per file during a facial mimicry task. The Dryad signal tables were written to SNIRF 1.1 and BIDS-NIRS without filtering, resampling, cropping or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,10 +32,10 @@
       "term": "emotional contagion"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "social interaction"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -86,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1dfd707212ca5178e78bb40b6b62dd294cf1127694f2e891240a4d9a699717c4"
+  "source_hash": "a88122e2f0a6a6ab7f5f66ee730f110233570849e3fb92665fe0bb2a0621c59c"
 }
